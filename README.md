@@ -46,7 +46,7 @@ filer      = "Yazi"
 launcher   = "StartuiLauncher"
 
 [stack]
-main       = ["Rust", "Python", "Java"]
+main       = ["Rust", "Python", "Java", "Gleam"]
 other      = ["JavaScript", "HTML", "CSS", "SQL", "R", "C"]
 
 [interests]
