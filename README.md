@@ -40,7 +40,7 @@ words      = [
 ]
 
 [environment]
-os         = "BunsenLabs Carbon-2(debian)"
+os         = "BunsenLabs Carbon-2 Linux(debian)"
 terminal   = "WezTerm"
 editor     = "Neovim"
 filer      = "Yazi"
